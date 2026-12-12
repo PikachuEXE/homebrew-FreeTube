@@ -1,6 +1,6 @@
 cask "pikachuexe-freetube" do
-  version "0.26.0"
-  sha256 "16b49e40297e35806aec173d2f2a9f2bf85e1e377207d40ac365c59e7a73a8b2"
+  version "0.26.1"
+  sha256 "cc05eed309ea50005f69e8c082cabe75b94732f434477b77362e20393df0692b"
 
   url "https://github.com/FreeTubeApp/FreeTube/releases/download/v#{version}-beta/freetube-#{version}-beta-mac-arm64.dmg"
   name "FreeTube"
